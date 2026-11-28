@@ -1,0 +1,42 @@
+# Personal data produced by the tools. Never commit any of it.
+out/
+state/
+.anti/
+*.db
+*.sqlite
+summary.json
+persona.json
+report.html
+transition.html
+roadmap*.json
+log.jsonl
+metrics.jsonl
+launchd.log
+
+# AI chat exports people drop next to the code (ChatGPT export, etc.)
+conversations.json
+*export*/
+
+# Secrets
+.env
+.env.*
+
+# Packaging (PyInstaller)
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.claude/
